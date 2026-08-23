@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Personal academic webpage of Yvon Bossut, post-doctoral researcher in model theory at Chanwon National University."
+    />
+    <title>Yvon Bossut — Model Theory</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="site-name" href="index.html" aria-label="Yvon Bossut, home">
+          <span>Yvon</span> Bossut
+        </a>
+        <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">
+          <span></span><span></span><span></span>
+          <span class="sr-only">Open navigation</span>
+        </button>
+        <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+          <a class="active" href="index.html" aria-current="page">Home</a>
+          <a href="research.html">Research</a>
+          <a href="talks.html">Talks</a>
+          <a href="people.html">People</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero home-hero" aria-label="Model theory and algebra">
+        <img class="hero-art" src="corotpont.jpg" alt="Landscape painting with a bridge by Corot" />
+      </section>
+
+      <div class="page-grid home-page-grid">
+        <aside class="profile-card" aria-label="Profile">
+          <img
+            class="portrait home-portrait"
+            src="v1.png"
+            alt="Portrait of Yvon Bossut"
+          />
+          <div class="profile-copy">
+            <h2>Yvon Bossut</h2>
+            <p>Post-doctoral researcher</p>
+            <ul class="profile-links">
+              <li>
+                <span class="profile-item">
+                  <span class="link-icon" aria-hidden="true">⌂</span>
+                  Chanwon National University
+                </span>
+              </li>
+              <li>
+                <span class="profile-item">
+                  <span class="link-icon" aria-hidden="true">@</span>
+                  bossutmath[at]gmail[dot]com
+                </span>
+              </li>
+              <li>
+                <a href="https://scholar.google.com/citations?user=4DVSAoUAAAAJ&amp;hl=fr&amp;oi=ao" target="_blank" rel="noreferrer">
+                  <span class="link-icon" aria-hidden="true">↗</span>
+                  Google Scholar
+                </a>
+              </li>
+              <li>
+                <a href="https://drive.google.com/file/d/1Xvk4UsmWBpBVfShqqqU20EdsuyVYEiBt/view?usp=sharing" target="_blank" rel="noreferrer">
+                  <span class="link-icon" aria-hidden="true">↗</span>
+                  Curriculum vitae
+                </a>
+              </li>
+            </ul>
+          </div>
+        </aside>
+
+        <article class="intro">
+          <h2>Welcome.</h2>
+          <div class="body-copy">
+            <p>
+              I am currently working as a post-doctoral researcher at Chanwon National University with
+              <a href="https://sites.google.com/site/leejunguk0323/home" target="_blank" rel="noreferrer">Junguk Lee</a>.
+            </p>
+            <p>
+              I study Model Theory, more precisely stability theory and its generalizations, especially NSOP<sub>1</sub>.
+              My research is centered on the topic of algebraic structures in NSOP<sub>1</sub> theories.
+            </p>
+            <p>
+              I did a PhD at the
+              <a href="https://math.univ-lyon1.fr/icj/" target="_blank" rel="noreferrer">Institut Camille Jordan</a>
+              under the supervision of
+              <a href="http://math.univ-lyon1.fr/homes-www/wagner/" target="_blank" rel="noreferrer">Frank O. Wagner</a>.
+              You can find the manuscript of my thesis
+              <a href="https://hal.science/tel-05293314v1/file/versionfinaleYB.pdf" target="_blank" rel="noreferrer">here</a>.
+            </p>
+          </div>
+
+          <div class="interest-card preparation-card">
+            <p class="section-label">In preparation:</p>
+            <p>
+              <strong>Canonical bases, ranks (and more) in NSOP<sub>1</sub> theories.</strong>
+              Joint work with Byunghan Kim and Joonhee Kim.
+            </p>
+          </div>
+        </article>
+      </div>
+    </main>
+
+    <footer class="site-footer research-footer">
+      <p class="footer-source-note">Image: Le pont de Narni, Camille Corot.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
