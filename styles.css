@@ -391,6 +391,17 @@ img {
   font-weight: 600;
 }
 
+.preparation-items {
+  display: grid;
+  gap: 14px;
+}
+
+.preparation-items p {
+  margin: 0;
+  color: #46514f;
+  line-height: 1.55;
+}
+
 .arrow-link {
   color: var(--forest);
   font-size: 0.8rem;
@@ -493,13 +504,6 @@ img {
   padding: 11px 0;
   display: block;
   text-decoration: none;
-  transition: padding 160ms ease, background 160ms ease;
-}
-
-.people-directory a:hover {
-  padding-right: 18px;
-  padding-left: 18px;
-  background: var(--white);
 }
 
 .person-name {
@@ -670,21 +674,6 @@ img {
   gap: 12px;
   align-items: center;
   border-bottom: 1px solid var(--line);
-}
-
-.paper::before {
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  content: "";
-  background: var(--white);
-  transform: scaleY(0);
-  transform-origin: bottom;
-  transition: transform 180ms ease;
-}
-
-.paper:hover::before {
-  transform: scaleY(1);
 }
 
 .paper-index {
